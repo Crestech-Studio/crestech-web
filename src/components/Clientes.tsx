@@ -18,6 +18,7 @@ const clientes: Cliente[] = [
   { nombre: "Ayedg.ph", rubro: "Productora audiovisual", logo: "/clientes/ayeph.jpg", fondo: "#0f0e14", ancho: 360, alto: 216, foto: true },
   { nombre: "La Casona de Susana", rubro: "Hostería", logo: "/clientes/casona-susana.webp", fondo: "#f5eee1", ancho: 320, alto: 320 },
   { nombre: "Nedutec", rubro: "Neurociencia y educación", logo: "/clientes/nedutec.png", fondo: "#ffffff", ancho: 440, alto: 249 },
+  { nombre: "Club El Alba", rubro: "Club de barrio", logo: "/clientes/el-alba.png", fondo: "#ffffff", ancho: 400, alto: 445 },
 ];
 
 function Item({ c, copia = false }: { c: Cliente; copia?: boolean }) {
