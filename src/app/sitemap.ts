@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { casoSlugs } from "@/data/casos";
 import { landingSlugs } from "@/data/landings";
 import { postSlugs } from "@/data/posts";
 
@@ -7,7 +8,7 @@ const siteUrl =
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
-  const routes = ["", "didactico", "sistemas-internos", ...landingSlugs, "blog", ...postSlugs.map((s) => `blog/${s}`)];
+  const routes = ["", "didactico", "sistemas-internos", "casos", ...casoSlugs.map((s) => `casos/${s}`), ...landingSlugs, "blog", ...postSlugs.map((s) => `blog/${s}`)];
   return routes.map((slug) => ({
     url: slug ? `${siteUrl}/${slug}` : siteUrl,
     lastModified: now,
