@@ -23,6 +23,62 @@ const cupio = (path: string) => `https://cupio.com.ar${path}?utm_source=crestech
 
 export const posts: Post[] = [
   {
+    slug: "reservas-directas-para-tu-hotel",
+    title: "Reservas directas: cómo depender menos de los portales",
+    description:
+      "Qué necesita la web de un hotel o una hostería para que el huésped reserve ahí mismo, y por qué no hace falta irse de los portales.",
+    date: "2026-12-17",
+    body: [
+      { type: "p", text: "Un huésped encuentra tu alojamiento en un portal, busca el nombre en Google y entra a tu web. Si ahí solo hay fotos y un teléfono, vuelve al portal y reserva por ese lado. La reserva entra igual, pero con una comisión de por medio, aunque la persona ya te había encontrado a vos." },
+      { type: "h2", text: "No se trata de irse de los portales" },
+      { type: "p", text: "Los portales traen gente que no te conoce, y eso vale. Lo que conviene revisar es qué pasa con los que ya te conocen: el que vino el año pasado, el que llega por recomendación, el que te vio en Instagram. Esas personas pueden reservar directo si se lo hacés fácil." },
+      { type: "h2", text: "Qué tiene que poder hacer el huésped" },
+      { type: "p", text: "Tres cosas, sin escribirle a nadie: ver qué días hay lugar, saber cuánto sale la noche en esas fechas y dejar la reserva hecha. Si falta una, aparece el mensaje de \"hola, ¿tenés lugar para el finde?\", y si llega a las once de la noche, quizás lo contestás cuando ya reservó en otro lado." },
+      { type: "h2", text: "Qué tenés que poder manejar vos" },
+      { type: "p", text: "Los precios por temporada, las fechas cerradas y las reservas que entran, desde un panel y sin pedirle el cambio a nadie. Ojo con un punto: si también vendés por portales, definí desde el principio cómo se van a bloquear las fechas de un lado cuando se ocupan del otro. Es lo que evita vender dos veces la misma habitación." },
+      { type: "h2", text: "Un ejemplo" },
+      { type: "p", text: "Para una hostería de Colón, Entre Ríos, hicimos el sitio con un calendario de reservas en la portada: cada fecha libre muestra su precio y, cuando entra una reserva, esos días quedan bloqueados. Está contado con capturas en [el caso de La Casona de Susana](/casos/casona-de-susana)." },
+      { type: "p", text: "Si tenés un alojamiento, mirá cómo lo armamos en [motor de reservas directas para hoteles](/hoteles) o escribinos y lo vemos con tus habitaciones." },
+    ],
+  },
+  {
+    slug: "cargar-una-propiedad-una-sola-vez",
+    title: "Inmobiliarias: cómo dejar de cargar la misma propiedad cinco veces",
+    description:
+      "La web, los portales e Instagram piden los mismos datos por separado. Cómo ordenar la carga para que los precios y los estados coincidan en todos lados.",
+    date: "2026-12-17",
+    body: [
+      { type: "p", text: "Entra una propiedad nueva y empieza la ronda: tu web, Zonaprop, Argenprop, MercadoLibre, Instagram. Las mismas fotos y los mismos metros, en cinco formularios distintos. Pero la carga no es lo peor. Lo peor viene después, cuando cambia el precio y hay que acordarse de los cinco." },
+      { type: "h2", text: "El problema se nota en las consultas" },
+      { type: "p", text: "Una propiedad reservada que sigue publicada trae llamados que no sirven. Un precio viejo en un portal trae una discusión. Y el interesado que pregunta por \"el de tres ambientes\" sin decir cuál te hace perder tiempo hasta entender de qué aviso habla." },
+      { type: "h2", text: "Elegí un solo lugar como original" },
+      { type: "p", text: "Aunque hoy no cambies de sistema, decidí dónde vive el dato verdadero: una planilla, tu web, lo que uses. Todo cambio se hace primero ahí y después se copia al resto. Con eso solo ya sabés cuál es el precio correcto cuando dos avisos no coinciden." },
+      { type: "h2", text: "Que se copie solo" },
+      { type: "p", text: "El paso siguiente es que la copia no la haga una persona. Es lo que hace Crestech House, nuestro sistema para inmobiliarias: cargás la propiedad una vez y desde el mismo panel se publica en tu web, Zonaprop, Argenprop, MercadoLibre e Instagram. Los avisos pagos de cada portal los seguís contratando con el portal, como siempre." },
+      { type: "h2", text: "Y que la consulta diga por cuál es" },
+      { type: "p", text: "Si cada ficha tiene su propio botón de WhatsApp, el mensaje llega con la propiedad ya identificada. Se puede ver funcionando en [el caso de Crestodina Propiedades](/casos/crestodina-propiedades), una inmobiliaria de Caballito que usa el sistema con su marca." },
+      { type: "p", text: "En [sistema para inmobiliarias](/inmobiliarias) están los planes y una demo con propiedades de ejemplo para recorrer sin pedir nada." },
+    ],
+  },
+  {
+    slug: "cuando-dejar-la-planilla",
+    title: "¿Planilla o sistema propio? Cómo saber cuándo cambiar",
+    description:
+      "La planilla alcanza para muchos negocios. Cuatro señales de que la tuya ya no, y qué ordenar antes de pagar un sistema.",
+    date: "2026-12-17",
+    body: [
+      { type: "p", text: "Una planilla bien armada es una buena herramienta: no cuesta nada, la entiende cualquiera y se cambia en un minuto. Si la usa una sola persona y los números cierran, no hay apuro por reemplazarla." },
+      { type: "h2", text: "Cuatro señales de que ya no alcanza" },
+      { type: "p", text: "La primera: hay más de una versión y nadie sabe cuál es la buena. La segunda: el mismo dato se escribe en dos o tres lugares, por ejemplo el turno en la agenda, el pago en la planilla y el cliente en el celular." },
+      { type: "p", text: "La tercera: para contestar algo simple, como quién debe este mes, hay que sentarse a cruzar hojas. Y la cuarta: solo una persona la entiende, y cuando se va de vacaciones el negocio trabaja a ciegas." },
+      { type: "h2", text: "Antes de pagar un sistema" },
+      { type: "p", text: "Anotá durante una semana qué se carga, quién lo carga y qué preguntas tenés que responder. Esa lista vale más que cualquier catálogo de funciones, porque muestra qué parte del trabajo se repite. Muchas veces alcanza con un producto que ya existe. Si es así, usalo: sale menos que algo a medida." },
+      { type: "h2", text: "Cuándo conviene a medida" },
+      { type: "p", text: "Cuando tu forma de trabajar tiene reglas que los sistemas armados no contemplan. Un estudio de pilates con dos sedes, por ejemplo, necesitaba juntar el calendario de las dos, los abonos, los cobros separados por medio de pago y la factura de ARCA. Lo mostramos por dentro en [sistemas internos](/sistemas-internos), con datos de ejemplo." },
+      { type: "p", text: "Si no sabés en cuál de los dos casos estás, escribinos. El primer vistazo es gratis y, si con lo que tenés alcanza, te lo decimos." },
+    ],
+  },
+  {
     slug: "abonos-de-clases-sin-planilla",
     title: "Cómo llevar los abonos de clases sin planilla",
     description:
