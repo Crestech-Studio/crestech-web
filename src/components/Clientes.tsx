@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 interface Cliente {
   nombre: string;
@@ -54,6 +55,11 @@ export default function Clientes() {
           ))}
         </ul>
       </div>
+      <p style={{ textAlign: "center", marginTop: 28 }}>
+        <Link href="/casos" style={{ color: "var(--gold-mid)", fontSize: 14 }}>
+          Ver casos de clientes <span aria-hidden="true">→</span>
+        </Link>
+      </p>
     </section>
   );
 }
