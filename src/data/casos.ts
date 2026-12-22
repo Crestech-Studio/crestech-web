@@ -1,5 +1,5 @@
 // Casos de clientes: fuente de verdad de /casos y /casos/[slug].
-// Cada afirmación se verificó contra el sitio en vivo o el código el 2026-12-17. Sin métricas: todavía no hay
+// Cada afirmación se verificó contra el sitio en vivo o el código el 2026-12-17 (El Alba, el 2026-12-22). Sin métricas: todavía no hay
 // ninguna medida, y no se publican números inventados (DEC-008). Capturas en public/casos/.
 
 export interface PantallaCaso {
@@ -155,6 +155,50 @@ export const casos: Caso[] = [
       { que: "Monitoreo", detalle: "si el sitio se cae, nos llega un aviso." },
     ],
     waMensaje: "Hola! Vi el caso de Impulso Deportivo en la web de Crestech y quiero ver cómo sería un sitio para nosotros.",
+  },
+  {
+    slug: "club-el-alba",
+    cliente: "Club El Alba",
+    rubro: "Club de barrio en Villa del Parque, Buenos Aires",
+    titulo: "La semana de un club, en una sola grilla",
+    resumen:
+      "Todas las actividades con sus días y horarios, y un botón para preguntar por WhatsApp por la que te interesa.",
+    intro:
+      "El Alba es un club de barrio que abrió en 1935. Le hicimos un sitio donde el vecino ve qué se puede hacer, qué días y a qué hora, y escribe directo por la actividad que eligió.",
+    sitio: "https://clubelalba.com.ar",
+    pantallas: [
+      {
+        clave: "alba-horarios",
+        etiqueta: "Horarios",
+        titulo: "Toda la semana de un vistazo",
+        texto:
+          "Las clases ordenadas por día y hora, con el día de hoy marcado. Se puede elegir una actividad y ver solo sus horarios. En el celular se pasa de un día al otro con un toque.",
+        alt: "Grilla semanal de Club El Alba con las clases por día y hora y el día actual marcado en amarillo",
+      },
+      {
+        clave: "alba-actividades",
+        etiqueta: "Actividades",
+        titulo: "Del interés a la consulta, en un toque",
+        texto:
+          "Doce actividades, con un filtro para chicos y otro para adultos. Al tocar una se abre WhatsApp con el mensaje ya escrito, así el club sabe por cuál preguntan.",
+        alt: "Lista de actividades de Club El Alba con el filtro para chicos y adultos y el botón para consultar",
+      },
+      {
+        clave: "alba-inicio",
+        etiqueta: "Portada",
+        titulo: "Se reconoce el club apenas se entra",
+        texto:
+          "La fachada, el verde del escudo y las letras de sus carteles. Desde ahí se va a las actividades, a la cancha o al salón.",
+        alt: "Portada del sitio de Club El Alba con la fachada del club y el título Más que un club, somos familia",
+      },
+    ],
+    incluye: [
+      { que: "Salón de fiestas", detalle: "qué trae, y un botón para consultar fechas por WhatsApp." },
+      { que: "Alquiler de cancha", detalle: "enlaza al sistema de reservas que el club ya usaba." },
+      { que: "Dominio propio", detalle: "clubelalba.com.ar, con el sitio ya registrado en Google." },
+      { que: "Monitoreo", detalle: "si el sitio se cae, nos llega un aviso." },
+    ],
+    waMensaje: "Hola! Vi el caso de Club El Alba en la web de Crestech y quiero ver cómo sería un sitio para nuestro club.",
   },
 ];
 
