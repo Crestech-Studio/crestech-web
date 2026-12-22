@@ -7,7 +7,7 @@ import styles from "./casos.module.css";
 
 const TITULO = "Casos de clientes | Crestech";
 const DESCRIPCION =
-  "Sitios y sistemas que hicimos para una hostería, una inmobiliaria y una asociación civil, con capturas reales y qué incluye cada uno.";
+  "Sitios y sistemas que hicimos para una hostería, una inmobiliaria, una asociación civil y un club de barrio, con capturas reales y qué incluye cada uno.";
 
 export const metadata: Metadata = {
   title: TITULO,
@@ -47,7 +47,7 @@ export default function CasosPage() {
                 alt={c.pantallas[0].alt}
                 width={2160}
                 height={1350}
-                sizes="(max-width: 899px) 100vw, 350px"
+                sizes="(max-width: 899px) 100vw, 540px"
               />
               <div className={styles.cuerpo}>
                 <span className={styles.rubro}>{c.rubro}</span>
